@@ -48,3 +48,11 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+
+BACKEND:: 
+
+cd backend
+python -m venv venv
+source venv/bin/activate
+uvicorn app.main:app --host 0.0.0.0 --port 8000
